@@ -1,3 +1,38 @@
+⚠️ CRITICAL SECURITY NOTICE — REMOVE DISMINEBRIDGE IMMEDIATELY
+
+Please remove DisMineBridge from your Minecraft server immediately and do not install or run any version until further notice.
+
+Malware has been confirmed in several older DisMineBridge JAR files. Preliminary investigations suggest that my former development environment may have been compromised, resulting in the unintentional distribution of infected builds.
+
+While initial security scans of newer versions have not detected the known malware, their integrity cannot yet be fully guaranteed.
+
+Affected users
+
+If you have previously installed or executed DisMineBridge, you are strongly advised to:
+
+* Stop your Minecraft server and remove DisMineBridge.
+* Treat the affected server as potentially compromised.
+* Scan your system and all installed plugins for malware.
+* Rotate potentially exposed credentials, including Discord bot tokens, database passwords, API keys and SSH credentials, from a trusted device.
+* Do not reinstall DisMineBridge until its security has been thoroughly verified.
+
+Investigation and transparency
+
+I am actively investigating the origin of the infection and reviewing my development environment, source code, build process and previously published releases.
+
+The distribution of malware was unintentional. I sincerely apologize to everyone affected by this security incident.
+
+An independent security report, including the affected versions, is available here:
+
+DisMineBridge — Modgrade Security Report
+
+The security of users takes absolute priority over the continued distribution of this project.
+
+Until further notice, no version of DisMineBridge should be considered safe to use.
+
+
+
+
 # DisMineBridge
 
 DisMineBridge is a comprehensive management and moderation plugin for **Minecraft Java Edition (Paper 1.21.8)** that bridges your Minecraft server with Discord, providing unified communication, moderation, and administration capabilities.
